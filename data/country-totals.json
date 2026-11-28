@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-11-27T00:30:08Z",
+    "exportDate": "2026-11-28T00:30:10Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_331_20261127T003008Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_332_20261128T003010Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 304460,
+  "totalCubers": 304482,
   "countries": [
     {
       "iso2": "US",
@@ -20,7 +20,7 @@
       "iso2": "CN",
       "name": "China",
       "continentId": "_Asia",
-      "cubers": 30283
+      "cubers": 30286
     },
     {
       "iso2": "IN",
@@ -140,7 +140,7 @@
       "iso2": "BO",
       "name": "Bolivia",
       "continentId": "_South America",
-      "cubers": 3264
+      "cubers": 3282
     },
     {
       "iso2": "SE",
@@ -176,7 +176,7 @@
       "iso2": "MN",
       "name": "Mongolia",
       "continentId": "_Asia",
-      "cubers": 2387
+      "cubers": 2386
     },
     {
       "iso2": "TR",
@@ -218,7 +218,7 @@
       "iso2": "AR",
       "name": "Argentina",
       "continentId": "_South America",
-      "cubers": 1863
+      "cubers": 1864
     },
     {
       "iso2": "NO",
@@ -260,7 +260,7 @@
       "iso2": "KZ",
       "name": "Kazakhstan",
       "continentId": "_Asia",
-      "cubers": 1392
+      "cubers": 1393
     },
     {
       "iso2": "HU",
