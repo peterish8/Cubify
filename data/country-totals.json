@@ -2,31 +2,31 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-11-29T00:30:25Z",
+    "exportDate": "2026-11-30T13:05:15Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_333_20261129T003025Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_334_20261130T130515Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 304580,
+  "totalCubers": 304825,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63475
+      "cubers": 63553
     },
     {
       "iso2": "CN",
       "name": "China",
       "continentId": "_Asia",
-      "cubers": 30288
+      "cubers": 30360
     },
     {
       "iso2": "IN",
       "name": "India",
       "continentId": "_Asia",
-      "cubers": 21525
+      "cubers": 21526
     },
     {
       "iso2": "AU",
@@ -50,7 +50,7 @@
       "iso2": "GB",
       "name": "United Kingdom",
       "continentId": "_Europe",
-      "cubers": 7143
+      "cubers": 7154
     },
     {
       "iso2": "PL",
@@ -80,19 +80,19 @@
       "iso2": "ES",
       "name": "Spain",
       "continentId": "_Europe",
-      "cubers": 5600
+      "cubers": 5599
     },
     {
       "iso2": "FR",
       "name": "France",
       "continentId": "_Europe",
-      "cubers": 5082
+      "cubers": 5093
     },
     {
       "iso2": "KR",
       "name": "Republic of Korea",
       "continentId": "_Asia",
-      "cubers": 4691
+      "cubers": 4692
     },
     {
       "iso2": "PE",
@@ -110,7 +110,7 @@
       "iso2": "MX",
       "name": "Mexico",
       "continentId": "_North America",
-      "cubers": 4473
+      "cubers": 4474
     },
     {
       "iso2": "ID",
@@ -122,7 +122,7 @@
       "iso2": "DE",
       "name": "Germany",
       "continentId": "_Europe",
-      "cubers": 4387
+      "cubers": 4396
     },
     {
       "iso2": "MY",
@@ -143,22 +143,22 @@
       "cubers": 3282
     },
     {
-      "iso2": "SE",
-      "name": "Sweden",
-      "continentId": "_Europe",
-      "cubers": 3112
-    },
-    {
       "iso2": "VN",
       "name": "Vietnam",
       "continentId": "_Asia",
-      "cubers": 3108
+      "cubers": 3131
+    },
+    {
+      "iso2": "SE",
+      "name": "Sweden",
+      "continentId": "_Europe",
+      "cubers": 3122
     },
     {
       "iso2": "UA",
       "name": "Ukraine",
       "continentId": "_Europe",
-      "cubers": 3023
+      "cubers": 3024
     },
     {
       "iso2": "IT",
@@ -182,7 +182,7 @@
       "iso2": "TR",
       "name": "Turkey",
       "continentId": "_Europe",
-      "cubers": 2308
+      "cubers": 2309
     },
     {
       "iso2": "ZA",
@@ -248,7 +248,7 @@
       "iso2": "IE",
       "name": "Ireland",
       "continentId": "_Europe",
-      "cubers": 1546
+      "cubers": 1564
     },
     {
       "iso2": "HK",
@@ -350,7 +350,7 @@
       "iso2": "LK",
       "name": "Sri Lanka",
       "continentId": "_Asia",
-      "cubers": 601
+      "cubers": 602
     },
     {
       "iso2": "PT",
@@ -407,6 +407,12 @@
       "cubers": 405
     },
     {
+      "iso2": "AZ",
+      "name": "Azerbaijan",
+      "continentId": "_Europe",
+      "cubers": 400
+    },
+    {
       "iso2": "JO",
       "name": "Jordan",
       "continentId": "_Asia",
@@ -423,12 +429,6 @@
       "name": "Kenya",
       "continentId": "_Africa",
       "cubers": 396
-    },
-    {
-      "iso2": "AZ",
-      "name": "Azerbaijan",
-      "continentId": "_Europe",
-      "cubers": 395
     },
     {
       "iso2": "HR",
@@ -482,7 +482,7 @@
       "iso2": "PK",
       "name": "Pakistan",
       "continentId": "_Asia",
-      "cubers": 310
+      "cubers": 311
     },
     {
       "iso2": "PA",
@@ -632,7 +632,7 @@
       "iso2": "AL",
       "name": "Albania",
       "continentId": "_Europe",
-      "cubers": 60
+      "cubers": 61
     },
     {
       "iso2": "ME",
@@ -650,7 +650,7 @@
       "iso2": "MO",
       "name": "Macau, China",
       "continentId": "_Asia",
-      "cubers": 54
+      "cubers": 55
     },
     {
       "iso2": "MT",
