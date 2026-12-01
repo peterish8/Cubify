@@ -1,3 +1,5 @@
+import context7Config from "./context7.config.cjs"
+
 // Only serialize the build workers on Windows, where multi-worker page-data
 // collection races on the filesystem (ENOENT /_document, vendor-chunks, *.nft.json).
 // On Vercel's Linux builders this workaround would needlessly slow the build.
@@ -28,6 +30,10 @@ const nextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
           { key: "X-DNS-Prefetch-Control", value: "off" },
+          {
+            key: "Link",
+            value: `<${context7Config.CONTEXT7_ASK_ENDPOINT}>; rel="search"; type="text/plain"; title="Search cubify.in"`,
+          },
         ],
       },
     ]
