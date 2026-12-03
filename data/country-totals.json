@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-02T00:30:22Z",
+    "exportDate": "2026-12-03T00:30:22Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_336_20261202T003022Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_337_20261203T003022Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 304974,
+  "totalCubers": 305060,
   "countries": [
     {
       "iso2": "US",
@@ -26,7 +26,7 @@
       "iso2": "IN",
       "name": "India",
       "continentId": "_Asia",
-      "cubers": 21526
+      "cubers": 21574
     },
     {
       "iso2": "AU",
@@ -56,7 +56,7 @@
       "iso2": "PL",
       "name": "Poland",
       "continentId": "_Europe",
-      "cubers": 7052
+      "cubers": 7054
     },
     {
       "iso2": "RU",
@@ -395,6 +395,12 @@
       "cubers": 475
     },
     {
+      "iso2": "KE",
+      "name": "Kenya",
+      "continentId": "_Africa",
+      "cubers": 432
+    },
+    {
       "iso2": "RS",
       "name": "Serbia",
       "continentId": "_Europe",
@@ -423,12 +429,6 @@
       "name": "Costa Rica",
       "continentId": "_North America",
       "cubers": 398
-    },
-    {
-      "iso2": "KE",
-      "name": "Kenya",
-      "continentId": "_Africa",
-      "cubers": 396
     },
     {
       "iso2": "HR",
