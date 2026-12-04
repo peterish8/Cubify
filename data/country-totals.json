@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-03T00:30:22Z",
+    "exportDate": "2026-12-04T00:30:35Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_337_20261203T003022Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_338_20261204T003035Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 305060,
+  "totalCubers": 305069,
   "countries": [
     {
       "iso2": "US",
@@ -545,16 +545,16 @@
       "cubers": 200
     },
     {
+      "iso2": "MG",
+      "name": "Madagascar",
+      "continentId": "_Africa",
+      "cubers": 198
+    },
+    {
       "iso2": "KW",
       "name": "Kuwait",
       "continentId": "_Asia",
       "cubers": 191
-    },
-    {
-      "iso2": "MG",
-      "name": "Madagascar",
-      "continentId": "_Africa",
-      "cubers": 190
     },
     {
       "iso2": "MK",
@@ -917,6 +917,12 @@
       "cubers": 3
     },
     {
+      "iso2": "HT",
+      "name": "Haiti",
+      "continentId": "_North America",
+      "cubers": 3
+    },
+    {
       "iso2": "SN",
       "name": "Senegal",
       "continentId": "_Africa",
@@ -932,12 +938,6 @@
       "iso2": "CG",
       "name": "Congo",
       "continentId": "_Africa",
-      "cubers": 2
-    },
-    {
-      "iso2": "HT",
-      "name": "Haiti",
-      "continentId": "_North America",
       "cubers": 2
     },
     {
