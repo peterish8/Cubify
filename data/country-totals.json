@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-07T00:30:05Z",
+    "exportDate": "2026-12-08T00:30:21Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_341_20261207T003005Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_342_20261208T003021Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 305249,
+  "totalCubers": 305307,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63603
+      "cubers": 63629
     },
     {
       "iso2": "CN",
@@ -26,7 +26,7 @@
       "iso2": "IN",
       "name": "India",
       "continentId": "_Asia",
-      "cubers": 21588
+      "cubers": 21601
     },
     {
       "iso2": "AU",
@@ -44,7 +44,7 @@
       "iso2": "BR",
       "name": "Brazil",
       "continentId": "_South America",
-      "cubers": 10492
+      "cubers": 10496
     },
     {
       "iso2": "GB",
@@ -110,7 +110,7 @@
       "iso2": "MX",
       "name": "Mexico",
       "continentId": "_North America",
-      "cubers": 4475
+      "cubers": 4476
     },
     {
       "iso2": "ID",
@@ -290,7 +290,7 @@
       "iso2": "EC",
       "name": "Ecuador",
       "continentId": "_South America",
-      "cubers": 1168
+      "cubers": 1178
     },
     {
       "iso2": "BE",
@@ -308,7 +308,7 @@
       "iso2": "VE",
       "name": "Venezuela",
       "continentId": "_South America",
-      "cubers": 1053
+      "cubers": 1054
     },
     {
       "iso2": "FI",
@@ -470,7 +470,7 @@
       "iso2": "LV",
       "name": "Latvia",
       "continentId": "_Europe",
-      "cubers": 331
+      "cubers": 334
     },
     {
       "iso2": "NG",
