@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-09T00:30:13Z",
+    "exportDate": "2026-12-10T00:30:06Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_343_20261209T003013Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_344_20261210T003006Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 305346,
+  "totalCubers": 305435,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63665
+      "cubers": 63678
     },
     {
       "iso2": "CN",
@@ -38,13 +38,13 @@
       "iso2": "CA",
       "name": "Canada",
       "continentId": "_North America",
-      "cubers": 11102
+      "cubers": 11103
     },
     {
       "iso2": "BR",
       "name": "Brazil",
       "continentId": "_South America",
-      "cubers": 10496
+      "cubers": 10530
     },
     {
       "iso2": "GB",
@@ -62,7 +62,7 @@
       "iso2": "RU",
       "name": "Russia",
       "continentId": "_Europe",
-      "cubers": 6816
+      "cubers": 6817
     },
     {
       "iso2": "PH",
@@ -80,7 +80,7 @@
       "iso2": "ES",
       "name": "Spain",
       "continentId": "_Europe",
-      "cubers": 5600
+      "cubers": 5606
     },
     {
       "iso2": "FR",
@@ -218,7 +218,7 @@
       "iso2": "AR",
       "name": "Argentina",
       "continentId": "_South America",
-      "cubers": 1866
+      "cubers": 1867
     },
     {
       "iso2": "NO",
@@ -233,16 +233,16 @@
       "cubers": 1711
     },
     {
+      "iso2": "IR",
+      "name": "Iran",
+      "continentId": "_Asia",
+      "cubers": 1661
+    },
+    {
       "iso2": "RO",
       "name": "Romania",
       "continentId": "_Europe",
       "cubers": 1660
-    },
-    {
-      "iso2": "IR",
-      "name": "Iran",
-      "continentId": "_Asia",
-      "cubers": 1659
     },
     {
       "iso2": "IE",
@@ -260,7 +260,7 @@
       "iso2": "KZ",
       "name": "Kazakhstan",
       "continentId": "_Asia",
-      "cubers": 1394
+      "cubers": 1406
     },
     {
       "iso2": "HU",
@@ -278,7 +278,7 @@
       "iso2": "CH",
       "name": "Switzerland",
       "continentId": "_Europe",
-      "cubers": 1290
+      "cubers": 1292
     },
     {
       "iso2": "DK",
@@ -338,7 +338,7 @@
       "iso2": "BG",
       "name": "Bulgaria",
       "continentId": "_Europe",
-      "cubers": 619
+      "cubers": 631
     },
     {
       "iso2": "DO",
@@ -437,16 +437,16 @@
       "cubers": 388
     },
     {
+      "iso2": "PY",
+      "name": "Paraguay",
+      "continentId": "_South America",
+      "cubers": 383
+    },
+    {
       "iso2": "SV",
       "name": "El Salvador",
       "continentId": "_North America",
       "cubers": 380
-    },
-    {
-      "iso2": "PY",
-      "name": "Paraguay",
-      "continentId": "_South America",
-      "cubers": 379
     },
     {
       "iso2": "DZ",
@@ -476,7 +476,7 @@
       "iso2": "NG",
       "name": "Nigeria",
       "continentId": "_Africa",
-      "cubers": 315
+      "cubers": 316
     },
     {
       "iso2": "PK",
