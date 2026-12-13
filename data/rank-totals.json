@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-12T00:30:05Z",
+    "exportDate": "2026-12-13T00:30:19Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_346_20261212T003005Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_347_20261213T003019Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
   "events": {
     "222": {
       "single": {
-        "world": 191760,
+        "world": 191803,
         "continents": {
           "_Africa": 3083,
-          "_Asia": 55120,
-          "_Europe": 51296,
+          "_Asia": 55155,
+          "_Europe": 51304,
           "_North America": 54582,
           "_Oceania": 10457,
           "_South America": 17222
@@ -97,7 +97,7 @@
           "JP": 1029,
           "KE": 239,
           "KG": 172,
-          "KH": 63,
+          "KH": 98,
           "KN": 3,
           "KR": 2364,
           "KW": 145,
@@ -150,7 +150,7 @@
           "RU": 4793,
           "SA": 58,
           "SD": 8,
-          "SE": 2377,
+          "SE": 2385,
           "SG": 1070,
           "SI": 335,
           "SK": 383,
@@ -186,11 +186,11 @@
         }
       },
       "average": {
-        "world": 186713,
+        "world": 186756,
         "continents": {
           "_Africa": 3022,
-          "_Asia": 52976,
-          "_Europe": 49974,
+          "_Asia": 53011,
+          "_Europe": 49982,
           "_North America": 53762,
           "_Oceania": 10339,
           "_South America": 16640
@@ -272,7 +272,7 @@
           "JP": 995,
           "KE": 236,
           "KG": 165,
-          "KH": 63,
+          "KH": 98,
           "KN": 3,
           "KR": 2299,
           "KW": 143,
@@ -325,7 +325,7 @@
           "RU": 4641,
           "SA": 56,
           "SD": 8,
-          "SE": 2348,
+          "SE": 2356,
           "SG": 964,
           "SI": 332,
           "SK": 380,
@@ -363,13 +363,13 @@
     },
     "333": {
       "single": {
-        "world": 292890,
+        "world": 292941,
         "continents": {
           "_Africa": 4984,
-          "_Asia": 93894,
-          "_Europe": 69477,
+          "_Asia": 93938,
+          "_Europe": 69483,
           "_North America": 79784,
-          "_Oceania": 14329,
+          "_Oceania": 14330,
           "_South America": 30422
         },
         "countries": {
@@ -382,7 +382,7 @@
           "AO": 94,
           "AR": 1754,
           "AT": 546,
-          "AU": 12101,
+          "AU": 12102,
           "AZ": 381,
           "BA": 144,
           "BB": 29,
@@ -450,9 +450,9 @@
           "JP": 3380,
           "KE": 397,
           "KG": 228,
-          "KH": 88,
+          "KH": 128,
           "KN": 4,
-          "KR": 4435,
+          "KR": 4436,
           "KW": 183,
           "KZ": 1343,
           "LA": 24,
@@ -493,7 +493,7 @@
           "PA": 288,
           "PE": 4362,
           "PG": 8,
-          "PH": 6689,
+          "PH": 6691,
           "PK": 302,
           "PL": 6742,
           "PS": 194,
@@ -506,7 +506,7 @@
           "RW": 2,
           "SA": 87,
           "SD": 16,
-          "SE": 3001,
+          "SE": 3007,
           "SG": 1573,
           "SI": 387,
           "SK": 461,
@@ -520,6 +520,7 @@
           "TG": 1,
           "TH": 1935,
           "TJ": 32,
+          "TL": 1,
           "TM": 6,
           "TN": 246,
           "TO": 8,
@@ -543,13 +544,13 @@
         }
       },
       "average": {
-        "world": 287494,
+        "world": 287545,
         "continents": {
           "_Africa": 4896,
-          "_Asia": 90865,
-          "_Europe": 68532,
+          "_Asia": 90909,
+          "_Europe": 68538,
           "_North America": 78951,
-          "_Oceania": 14186,
+          "_Oceania": 14187,
           "_South America": 30064
         },
         "countries": {
@@ -562,7 +563,7 @@
           "AO": 93,
           "AR": 1729,
           "AT": 536,
-          "AU": 11986,
+          "AU": 11987,
           "AZ": 371,
           "BA": 142,
           "BB": 29,
@@ -630,9 +631,9 @@
           "JP": 3223,
           "KE": 392,
           "KG": 225,
-          "KH": 87,
+          "KH": 127,
           "KN": 4,
-          "KR": 4280,
+          "KR": 4281,
           "KW": 180,
           "KZ": 1307,
           "LA": 24,
@@ -673,7 +674,7 @@
           "PA": 287,
           "PE": 4311,
           "PG": 8,
-          "PH": 6422,
+          "PH": 6424,
           "PK": 301,
           "PL": 6615,
           "PS": 187,
@@ -686,7 +687,7 @@
           "RW": 2,
           "SA": 86,
           "SD": 15,
-          "SE": 2974,
+          "SE": 2980,
           "SG": 1506,
           "SI": 384,
           "SK": 456,
@@ -700,6 +701,7 @@
           "TG": 1,
           "TH": 1894,
           "TJ": 31,
+          "TL": 1,
           "TM": 6,
           "TN": 237,
           "TO": 8,
@@ -725,11 +727,11 @@
     },
     "333bf": {
       "single": {
-        "world": 12492,
+        "world": 12495,
         "continents": {
           "_Africa": 116,
           "_Asia": 3860,
-          "_Europe": 4231,
+          "_Europe": 4234,
           "_North America": 2902,
           "_Oceania": 491,
           "_South America": 892
@@ -830,7 +832,7 @@
           "RS": 15,
           "RU": 311,
           "SA": 3,
-          "SE": 166,
+          "SE": 169,
           "SG": 85,
           "SI": 28,
           "SK": 34,
@@ -1555,10 +1557,10 @@
     },
     "333oh": {
       "single": {
-        "world": 75779,
+        "world": 75801,
         "continents": {
           "_Africa": 1042,
-          "_Asia": 22879,
+          "_Asia": 22901,
           "_Europe": 20711,
           "_North America": 21425,
           "_Oceania": 3343,
@@ -1636,7 +1638,7 @@
           "JP": 540,
           "KE": 48,
           "KG": 68,
-          "KH": 31,
+          "KH": 53,
           "KN": 2,
           "KR": 997,
           "KW": 52,
@@ -1722,10 +1724,10 @@
         }
       },
       "average": {
-        "world": 59155,
+        "world": 59175,
         "continents": {
           "_Africa": 875,
-          "_Asia": 19110,
+          "_Asia": 19130,
           "_Europe": 15480,
           "_North America": 16113,
           "_Oceania": 2278,
@@ -1801,7 +1803,7 @@
           "JP": 498,
           "KE": 47,
           "KG": 57,
-          "KH": 30,
+          "KH": 50,
           "KN": 1,
           "KR": 867,
           "KW": 46,
@@ -1886,10 +1888,10 @@
     },
     "444": {
       "single": {
-        "world": 86089,
+        "world": 86109,
         "continents": {
           "_Africa": 1093,
-          "_Asia": 23141,
+          "_Asia": 23161,
           "_Europe": 25841,
           "_North America": 25548,
           "_Oceania": 3904,
@@ -1968,7 +1970,7 @@
           "JP": 700,
           "KE": 50,
           "KG": 92,
-          "KH": 38,
+          "KH": 58,
           "KN": 2,
           "KR": 1327,
           "KW": 49,
@@ -2054,10 +2056,10 @@
         }
       },
       "average": {
-        "world": 56112,
+        "world": 56127,
         "continents": {
           "_Africa": 851,
-          "_Asia": 16637,
+          "_Asia": 16652,
           "_Europe": 15802,
           "_North America": 15580,
           "_Oceania": 2356,
@@ -2135,7 +2137,7 @@
           "JP": 635,
           "KE": 44,
           "KG": 64,
-          "KH": 31,
+          "KH": 46,
           "KN": 1,
           "KR": 1128,
           "KW": 34,
@@ -4288,13 +4290,13 @@
     },
     "pyram": {
       "single": {
-        "world": 132711,
+        "world": 132730,
         "continents": {
           "_Africa": 1940,
-          "_Asia": 36391,
-          "_Europe": 38095,
+          "_Asia": 36404,
+          "_Europe": 38100,
           "_North America": 37843,
-          "_Oceania": 7362,
+          "_Oceania": 7363,
           "_South America": 11080
         },
         "countries": {
@@ -4307,7 +4309,7 @@
           "AO": 36,
           "AR": 862,
           "AT": 272,
-          "AU": 6171,
+          "AU": 6172,
           "AZ": 198,
           "BA": 72,
           "BB": 16,
@@ -4362,7 +4364,7 @@
           "ID": 1694,
           "IE": 942,
           "IL": 974,
-          "IN": 9065,
+          "IN": 9064,
           "IQ": 17,
           "IR": 503,
           "IS": 101,
@@ -4372,7 +4374,7 @@
           "JP": 704,
           "KE": 163,
           "KG": 148,
-          "KH": 39,
+          "KH": 53,
           "KN": 3,
           "KR": 1309,
           "KW": 105,
@@ -4425,7 +4427,7 @@
           "RU": 3787,
           "SA": 44,
           "SD": 3,
-          "SE": 1780,
+          "SE": 1785,
           "SG": 655,
           "SI": 239,
           "SK": 261,
@@ -4460,13 +4462,13 @@
         }
       },
       "average": {
-        "world": 127637,
+        "world": 127656,
         "continents": {
           "_Africa": 1905,
-          "_Asia": 34367,
-          "_Europe": 36674,
+          "_Asia": 34380,
+          "_Europe": 36679,
           "_North America": 37036,
-          "_Oceania": 7266,
+          "_Oceania": 7267,
           "_South America": 10389
         },
         "countries": {
@@ -4479,7 +4481,7 @@
           "AO": 36,
           "AR": 840,
           "AT": 268,
-          "AU": 6089,
+          "AU": 6090,
           "AZ": 191,
           "BA": 71,
           "BB": 16,
@@ -4534,7 +4536,7 @@
           "ID": 1639,
           "IE": 936,
           "IL": 958,
-          "IN": 8457,
+          "IN": 8456,
           "IQ": 15,
           "IR": 493,
           "IS": 98,
@@ -4544,7 +4546,7 @@
           "JP": 689,
           "KE": 160,
           "KG": 145,
-          "KH": 39,
+          "KH": 53,
           "KN": 3,
           "KR": 1259,
           "KW": 104,
@@ -4596,7 +4598,7 @@
           "RU": 3682,
           "SA": 41,
           "SD": 3,
-          "SE": 1715,
+          "SE": 1720,
           "SG": 546,
           "SI": 237,
           "SK": 260,
@@ -4633,11 +4635,11 @@
     },
     "skewb": {
       "single": {
-        "world": 75153,
+        "world": 75157,
         "continents": {
           "_Africa": 739,
           "_Asia": 17631,
-          "_Europe": 23655,
+          "_Europe": 23659,
           "_North America": 24205,
           "_Oceania": 4314,
           "_South America": 4609
@@ -4765,7 +4767,7 @@
           "RS": 145,
           "RU": 2266,
           "SA": 31,
-          "SE": 1203,
+          "SE": 1207,
           "SG": 358,
           "SI": 157,
           "SK": 187,
@@ -4795,11 +4797,11 @@
         }
       },
       "average": {
-        "world": 72056,
+        "world": 72060,
         "continents": {
           "_Africa": 717,
           "_Asia": 16513,
-          "_Europe": 22703,
+          "_Europe": 22707,
           "_North America": 23605,
           "_Oceania": 4242,
           "_South America": 4276
@@ -4927,7 +4929,7 @@
           "RS": 143,
           "RU": 2182,
           "SA": 30,
-          "SE": 1150,
+          "SE": 1154,
           "SG": 325,
           "SI": 157,
           "SK": 184,
