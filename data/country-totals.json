@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-17T00:30:33Z",
+    "exportDate": "2026-12-18T00:30:15Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_351_20261217T003033Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_352_20261218T003015Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 306189,
+  "totalCubers": 306204,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63787
+      "cubers": 63800
     },
     {
       "iso2": "CN",
@@ -233,15 +233,15 @@
       "cubers": 1714
     },
     {
-      "iso2": "IR",
-      "name": "Iran",
-      "continentId": "_Asia",
-      "cubers": 1661
-    },
-    {
       "iso2": "RO",
       "name": "Romania",
       "continentId": "_Europe",
+      "cubers": 1663
+    },
+    {
+      "iso2": "IR",
+      "name": "Iran",
+      "continentId": "_Asia",
       "cubers": 1661
     },
     {
