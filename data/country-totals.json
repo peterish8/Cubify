@@ -2,31 +2,31 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-19T00:30:16Z",
+    "exportDate": "2026-12-20T00:30:13Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_353_20261219T003016Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_354_20261220T003013Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 306209,
+  "totalCubers": 306274,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63800
+      "cubers": 63817
     },
     {
       "iso2": "CN",
       "name": "China",
       "continentId": "_Asia",
-      "cubers": 30480
+      "cubers": 30481
     },
     {
       "iso2": "IN",
       "name": "India",
       "continentId": "_Asia",
-      "cubers": 21621
+      "cubers": 21634
     },
     {
       "iso2": "AU",
@@ -44,19 +44,19 @@
       "iso2": "BR",
       "name": "Brazil",
       "continentId": "_South America",
-      "cubers": 10606
+      "cubers": 10615
     },
     {
       "iso2": "GB",
       "name": "United Kingdom",
       "continentId": "_Europe",
-      "cubers": 7176
+      "cubers": 7177
     },
     {
       "iso2": "PL",
       "name": "Poland",
       "continentId": "_Europe",
-      "cubers": 7078
+      "cubers": 7084
     },
     {
       "iso2": "PH",
@@ -74,7 +74,7 @@
       "iso2": "CO",
       "name": "Colombia",
       "continentId": "_South America",
-      "cubers": 6254
+      "cubers": 6264
     },
     {
       "iso2": "ES",
@@ -92,13 +92,13 @@
       "iso2": "KR",
       "name": "Republic of Korea",
       "continentId": "_Asia",
-      "cubers": 4697
+      "cubers": 4698
     },
     {
       "iso2": "PE",
       "name": "Peru",
       "continentId": "_South America",
-      "cubers": 4614
+      "cubers": 4615
     },
     {
       "iso2": "TW",
@@ -164,7 +164,7 @@
       "iso2": "IT",
       "name": "Italy",
       "continentId": "_Europe",
-      "cubers": 3000
+      "cubers": 3002
     },
     {
       "iso2": "MN",
@@ -194,7 +194,7 @@
       "iso2": "NZ",
       "name": "New Zealand",
       "continentId": "_Oceania",
-      "cubers": 2244
+      "cubers": 2245
     },
     {
       "iso2": "CL",
@@ -236,7 +236,7 @@
       "iso2": "RO",
       "name": "Romania",
       "continentId": "_Europe",
-      "cubers": 1663
+      "cubers": 1664
     },
     {
       "iso2": "IR",
@@ -260,7 +260,7 @@
       "iso2": "KZ",
       "name": "Kazakhstan",
       "continentId": "_Asia",
-      "cubers": 1407
+      "cubers": 1408
     },
     {
       "iso2": "HU",
@@ -278,7 +278,7 @@
       "iso2": "CH",
       "name": "Switzerland",
       "continentId": "_Europe",
-      "cubers": 1302
+      "cubers": 1303
     },
     {
       "iso2": "DK",
