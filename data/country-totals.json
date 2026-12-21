@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-20T00:30:13Z",
+    "exportDate": "2026-12-21T00:30:06Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_354_20261220T003013Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_355_20261221T003006Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 306274,
+  "totalCubers": 306390,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63817
+      "cubers": 63857
     },
     {
       "iso2": "CN",
       "name": "China",
       "continentId": "_Asia",
-      "cubers": 30481
+      "cubers": 30482
     },
     {
       "iso2": "IN",
@@ -56,13 +56,13 @@
       "iso2": "PL",
       "name": "Poland",
       "continentId": "_Europe",
-      "cubers": 7084
+      "cubers": 7102
     },
     {
       "iso2": "PH",
       "name": "Philippines",
       "continentId": "_Asia",
-      "cubers": 6840
+      "cubers": 6863
     },
     {
       "iso2": "RU",
@@ -110,7 +110,7 @@
       "iso2": "MX",
       "name": "Mexico",
       "continentId": "_North America",
-      "cubers": 4482
+      "cubers": 4483
     },
     {
       "iso2": "ID",
@@ -122,7 +122,7 @@
       "iso2": "DE",
       "name": "Germany",
       "continentId": "_Europe",
-      "cubers": 4404
+      "cubers": 4406
     },
     {
       "iso2": "MY",
@@ -152,7 +152,7 @@
       "iso2": "SE",
       "name": "Sweden",
       "continentId": "_Europe",
-      "cubers": 3142
+      "cubers": 3145
     },
     {
       "iso2": "UA",
@@ -176,7 +176,7 @@
       "iso2": "NL",
       "name": "Netherlands",
       "continentId": "_Europe",
-      "cubers": 2431
+      "cubers": 2448
     },
     {
       "iso2": "ZA",
@@ -296,13 +296,13 @@
       "iso2": "BE",
       "name": "Belgium",
       "continentId": "_Europe",
-      "cubers": 1163
+      "cubers": 1164
     },
     {
       "iso2": "GR",
       "name": "Greece",
       "continentId": "_Europe",
-      "cubers": 1093
+      "cubers": 1103
     },
     {
       "iso2": "VE",
