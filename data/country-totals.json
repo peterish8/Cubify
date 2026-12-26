@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-25T00:30:04Z",
+    "exportDate": "2026-12-26T00:30:21Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_359_20261225T003004Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_360_20261226T003021Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 306878,
+  "totalCubers": 306946,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63914
+      "cubers": 63923
     },
     {
       "iso2": "CN",
@@ -50,19 +50,19 @@
       "iso2": "GB",
       "name": "United Kingdom",
       "continentId": "_Europe",
-      "cubers": 7188
+      "cubers": 7189
     },
     {
       "iso2": "PL",
       "name": "Poland",
       "continentId": "_Europe",
-      "cubers": 7102
+      "cubers": 7103
     },
     {
       "iso2": "PH",
       "name": "Philippines",
       "continentId": "_Asia",
-      "cubers": 6893
+      "cubers": 6934
     },
     {
       "iso2": "RU",
@@ -407,10 +407,16 @@
       "cubers": 426
     },
     {
+      "iso2": "CR",
+      "name": "Costa Rica",
+      "continentId": "_North America",
+      "cubers": 414
+    },
+    {
       "iso2": "PK",
       "name": "Pakistan",
       "continentId": "_Asia",
-      "cubers": 411
+      "cubers": 410
     },
     {
       "iso2": "SI",
@@ -429,12 +435,6 @@
       "name": "Jordan",
       "continentId": "_Asia",
       "cubers": 399
-    },
-    {
-      "iso2": "CR",
-      "name": "Costa Rica",
-      "continentId": "_North America",
-      "cubers": 398
     },
     {
       "iso2": "HR",
@@ -488,7 +488,7 @@
       "iso2": "PA",
       "name": "Panama",
       "continentId": "_North America",
-      "cubers": 296
+      "cubers": 297
     },
     {
       "iso2": "TN",
