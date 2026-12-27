@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-26T00:30:21Z",
+    "exportDate": "2026-12-27T00:30:19Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_360_20261226T003021Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_361_20261227T003019Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 306946,
+  "totalCubers": 307045,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63923
+      "cubers": 63947
     },
     {
       "iso2": "CN",
@@ -26,7 +26,7 @@
       "iso2": "IN",
       "name": "India",
       "continentId": "_Asia",
-      "cubers": 21669
+      "cubers": 21678
     },
     {
       "iso2": "AU",
@@ -50,7 +50,7 @@
       "iso2": "GB",
       "name": "United Kingdom",
       "continentId": "_Europe",
-      "cubers": 7189
+      "cubers": 7192
     },
     {
       "iso2": "PL",
@@ -116,7 +116,7 @@
       "iso2": "ID",
       "name": "Indonesia",
       "continentId": "_Asia",
-      "cubers": 4465
+      "cubers": 4466
     },
     {
       "iso2": "DE",
@@ -140,7 +140,7 @@
       "iso2": "BO",
       "name": "Bolivia",
       "continentId": "_South America",
-      "cubers": 3282
+      "cubers": 3301
     },
     {
       "iso2": "VN",
@@ -272,7 +272,7 @@
       "iso2": "GT",
       "name": "Guatemala",
       "continentId": "_North America",
-      "cubers": 1316
+      "cubers": 1317
     },
     {
       "iso2": "CH",
@@ -368,7 +368,7 @@
       "iso2": "EG",
       "name": "Egypt",
       "continentId": "_Africa",
-      "cubers": 562
+      "cubers": 570
     },
     {
       "iso2": "AT",
@@ -407,16 +407,16 @@
       "cubers": 426
     },
     {
+      "iso2": "PK",
+      "name": "Pakistan",
+      "continentId": "_Asia",
+      "cubers": 417
+    },
+    {
       "iso2": "CR",
       "name": "Costa Rica",
       "continentId": "_North America",
       "cubers": 414
-    },
-    {
-      "iso2": "PK",
-      "name": "Pakistan",
-      "continentId": "_Asia",
-      "cubers": 410
     },
     {
       "iso2": "SI",
@@ -434,7 +434,7 @@
       "iso2": "JO",
       "name": "Jordan",
       "continentId": "_Asia",
-      "cubers": 399
+      "cubers": 400
     },
     {
       "iso2": "HR",
@@ -449,16 +449,16 @@
       "cubers": 383
     },
     {
+      "iso2": "SV",
+      "name": "El Salvador",
+      "continentId": "_North America",
+      "cubers": 383
+    },
+    {
       "iso2": "DZ",
       "name": "Algeria",
       "continentId": "_Africa",
       "cubers": 381
-    },
-    {
-      "iso2": "SV",
-      "name": "El Salvador",
-      "continentId": "_North America",
-      "cubers": 380
     },
     {
       "iso2": "EE",
@@ -587,6 +587,12 @@
       "cubers": 107
     },
     {
+      "iso2": "SA",
+      "name": "Saudi Arabia",
+      "continentId": "_Asia",
+      "cubers": 107
+    },
+    {
       "iso2": "BH",
       "name": "Bahrain",
       "continentId": "_Asia",
@@ -597,12 +603,6 @@
       "name": "Angola",
       "continentId": "_Africa",
       "cubers": 97
-    },
-    {
-      "iso2": "SA",
-      "name": "Saudi Arabia",
-      "continentId": "_Asia",
-      "cubers": 90
     },
     {
       "iso2": "LU",
@@ -620,7 +620,7 @@
       "iso2": "SY",
       "name": "Syria",
       "continentId": "_Asia",
-      "cubers": 71
+      "cubers": 75
     },
     {
       "iso2": "GH",
@@ -749,6 +749,12 @@
       "cubers": 23
     },
     {
+      "iso2": "SD",
+      "name": "Sudan",
+      "continentId": "_Africa",
+      "cubers": 18
+    },
+    {
       "iso2": "BW",
       "name": "Botswana",
       "continentId": "_Africa",
@@ -758,12 +764,6 @@
       "iso2": "OM",
       "name": "Oman",
       "continentId": "_Asia",
-      "cubers": 16
-    },
-    {
-      "iso2": "SD",
-      "name": "Sudan",
-      "continentId": "_Africa",
       "cubers": 16
     },
     {
