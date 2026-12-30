@@ -2,31 +2,31 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-29T00:30:12Z",
+    "exportDate": "2026-12-30T00:30:28Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_363_20261229T003012Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_364_20261230T003028Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 307289,
+  "totalCubers": 307370,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63956
+      "cubers": 63957
     },
     {
       "iso2": "CN",
       "name": "China",
       "continentId": "_Asia",
-      "cubers": 30694
+      "cubers": 30695
     },
     {
       "iso2": "IN",
       "name": "India",
       "continentId": "_Asia",
-      "cubers": 21706
+      "cubers": 21708
     },
     {
       "iso2": "AU",
@@ -62,7 +62,7 @@
       "iso2": "PH",
       "name": "Philippines",
       "continentId": "_Asia",
-      "cubers": 6934
+      "cubers": 6970
     },
     {
       "iso2": "RU",
@@ -224,7 +224,7 @@
       "iso2": "NO",
       "name": "Norway",
       "continentId": "_Europe",
-      "cubers": 1770
+      "cubers": 1779
     },
     {
       "iso2": "SG",
@@ -341,6 +341,12 @@
       "cubers": 632
     },
     {
+      "iso2": "NP",
+      "name": "Nepal",
+      "continentId": "_Asia",
+      "cubers": 620
+    },
+    {
       "iso2": "DO",
       "name": "Dominican Republic",
       "continentId": "_North America",
@@ -357,12 +363,6 @@
       "name": "Portugal",
       "continentId": "_Europe",
       "cubers": 591
-    },
-    {
-      "iso2": "NP",
-      "name": "Nepal",
-      "continentId": "_Asia",
-      "cubers": 588
     },
     {
       "iso2": "EG",
