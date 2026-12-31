@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-30T00:30:28Z",
+    "exportDate": "2026-12-31T00:38:12Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_364_20261230T003028Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_365_20261231T003812Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
   "events": {
     "222": {
       "single": {
-        "world": 192809,
+        "world": 192816,
         "continents": {
-          "_Africa": 3101,
+          "_Africa": 3108,
           "_Asia": 55657,
           "_Europe": 51444,
           "_North America": 54776,
@@ -66,7 +66,7 @@
           "DZ": 163,
           "EC": 692,
           "EE": 262,
-          "EG": 366,
+          "EG": 373,
           "ER": 3,
           "ES": 3982,
           "ET": 8,
@@ -186,9 +186,9 @@
         }
       },
       "average": {
-        "world": 187731,
+        "world": 187738,
         "continents": {
-          "_Africa": 3039,
+          "_Africa": 3046,
           "_Asia": 53487,
           "_Europe": 50124,
           "_North America": 53954,
@@ -241,7 +241,7 @@
           "DZ": 161,
           "EC": 684,
           "EE": 257,
-          "EG": 354,
+          "EG": 361,
           "ER": 3,
           "ES": 3911,
           "ET": 8,
@@ -363,10 +363,10 @@
     },
     "333": {
       "single": {
-        "world": 294669,
+        "world": 294677,
         "continents": {
-          "_Africa": 5015,
-          "_Asia": 94851,
+          "_Africa": 5022,
+          "_Asia": 94852,
           "_Europe": 69698,
           "_North America": 80115,
           "_Oceania": 14358,
@@ -418,7 +418,7 @@
           "DZ": 370,
           "EC": 1121,
           "EE": 340,
-          "EG": 535,
+          "EG": 542,
           "ER": 4,
           "ES": 5312,
           "ET": 10,
@@ -515,7 +515,7 @@
           "SO": 1,
           "SR": 4,
           "SV": 360,
-          "SY": 73,
+          "SY": 74,
           "SZ": 2,
           "TG": 1,
           "TH": 1953,
@@ -544,10 +544,10 @@
         }
       },
       "average": {
-        "world": 289256,
+        "world": 289264,
         "continents": {
-          "_Africa": 4927,
-          "_Asia": 91815,
+          "_Africa": 4934,
+          "_Asia": 91816,
           "_Europe": 68752,
           "_North America": 79275,
           "_Oceania": 14214,
@@ -599,7 +599,7 @@
           "DZ": 360,
           "EC": 1111,
           "EE": 337,
-          "EG": 522,
+          "EG": 529,
           "ER": 4,
           "ES": 5238,
           "ET": 10,
@@ -696,7 +696,7 @@
           "SO": 1,
           "SR": 4,
           "SV": 359,
-          "SY": 73,
+          "SY": 74,
           "SZ": 2,
           "TG": 1,
           "TH": 1912,
@@ -857,9 +857,9 @@
         }
       },
       "average": {
-        "world": 3830,
+        "world": 3831,
         "continents": {
-          "_Africa": 33,
+          "_Africa": 34,
           "_Asia": 1118,
           "_Europe": 1330,
           "_North America": 886,
@@ -893,7 +893,7 @@
           "DZ": 2,
           "EC": 6,
           "EE": 10,
-          "EG": 3,
+          "EG": 4,
           "ES": 82,
           "FI": 22,
           "FR": 129,
@@ -972,9 +972,9 @@
     },
     "333fm": {
       "single": {
-        "world": 12649,
+        "world": 12656,
         "continents": {
-          "_Africa": 90,
+          "_Africa": 97,
           "_Asia": 3470,
           "_Europe": 4729,
           "_North America": 2850,
@@ -1013,7 +1013,7 @@
           "DZ": 2,
           "EC": 23,
           "EE": 40,
-          "EG": 8,
+          "EG": 15,
           "ES": 290,
           "FI": 96,
           "FR": 376,
@@ -2225,9 +2225,9 @@
     },
     "444bf": {
       "single": {
-        "world": 2244,
+        "world": 2246,
         "continents": {
-          "_Africa": 22,
+          "_Africa": 24,
           "_Asia": 574,
           "_Europe": 835,
           "_North America": 572,
@@ -2256,7 +2256,7 @@
           "DZ": 1,
           "EC": 2,
           "EE": 6,
-          "EG": 1,
+          "EG": 3,
           "ES": 57,
           "FI": 11,
           "FR": 73,
@@ -2707,9 +2707,9 @@
     },
     "555bf": {
       "single": {
-        "world": 1168,
+        "world": 1169,
         "continents": {
-          "_Africa": 9,
+          "_Africa": 10,
           "_Asia": 317,
           "_Europe": 433,
           "_North America": 285,
@@ -2736,6 +2736,7 @@
           "DK": 8,
           "EC": 2,
           "EE": 2,
+          "EG": 1,
           "ES": 29,
           "FI": 4,
           "FR": 30,
@@ -2853,9 +2854,9 @@
     },
     "666": {
       "single": {
-        "world": 18119,
+        "world": 18124,
         "continents": {
-          "_Africa": 153,
+          "_Africa": 158,
           "_Asia": 4333,
           "_Europe": 5918,
           "_North America": 5725,
@@ -2898,7 +2899,7 @@
           "DZ": 3,
           "EC": 44,
           "EE": 27,
-          "EG": 16,
+          "EG": 21,
           "ES": 329,
           "FI": 119,
           "FR": 448,
@@ -2992,9 +2993,9 @@
         }
       },
       "average": {
-        "world": 13307,
+        "world": 13312,
         "continents": {
-          "_Africa": 128,
+          "_Africa": 133,
           "_Asia": 3551,
           "_Europe": 4188,
           "_North America": 3928,
@@ -3035,7 +3036,7 @@
           "DZ": 3,
           "EC": 35,
           "EE": 20,
-          "EG": 12,
+          "EG": 17,
           "ES": 218,
           "FI": 88,
           "FR": 337,
@@ -3130,9 +3131,9 @@
     },
     "777": {
       "single": {
-        "world": 14769,
+        "world": 14773,
         "continents": {
-          "_Africa": 121,
+          "_Africa": 125,
           "_Asia": 3636,
           "_Europe": 4916,
           "_North America": 4464,
@@ -3173,7 +3174,7 @@
           "DZ": 3,
           "EC": 36,
           "EE": 21,
-          "EG": 12,
+          "EG": 16,
           "ES": 274,
           "FI": 103,
           "FR": 383,
@@ -3265,9 +3266,9 @@
         }
       },
       "average": {
-        "world": 10298,
+        "world": 10299,
         "continents": {
-          "_Africa": 88,
+          "_Africa": 89,
           "_Asia": 2888,
           "_Europe": 3241,
           "_North America": 2941,
@@ -3308,7 +3309,7 @@
           "DZ": 3,
           "EC": 26,
           "EE": 11,
-          "EG": 7,
+          "EG": 8,
           "ES": 165,
           "FI": 76,
           "FR": 247,

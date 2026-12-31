@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-30T00:30:28Z",
+    "exportDate": "2026-12-31T00:38:12Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_364_20261230T003028Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_365_20261231T003812Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 307370,
+  "totalCubers": 307376,
   "countries": [
     {
       "iso2": "US",
@@ -368,7 +368,7 @@
       "iso2": "EG",
       "name": "Egypt",
       "continentId": "_Africa",
-      "cubers": 570
+      "cubers": 575
     },
     {
       "iso2": "AT",
@@ -620,7 +620,7 @@
       "iso2": "SY",
       "name": "Syria",
       "continentId": "_Asia",
-      "cubers": 75
+      "cubers": 76
     },
     {
       "iso2": "GH",
