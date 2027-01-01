@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "source": {
     "name": "World Cube Association Results Export",
-    "exportDate": "2026-12-31T00:38:12Z",
+    "exportDate": "2027-01-01T00:30:38Z",
     "exportFormatVersion": "2.0.2",
-    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_365_20261231T003812Z.tsv.zip",
+    "archiveUrl": "https://exports.worldcubeassociation.org/results/WCA_export_v2_001_20270101T003038Z.tsv.zip",
     "url": "https://www.worldcubeassociation.org/export/results",
     "attribution": "Based on competition results owned and maintained by the World Cube Association."
   },
-  "totalCubers": 307376,
+  "totalCubers": 307416,
   "countries": [
     {
       "iso2": "US",
       "name": "United States",
       "continentId": "_North America",
-      "cubers": 63957
+      "cubers": 63968
     },
     {
       "iso2": "CN",
       "name": "China",
       "continentId": "_Asia",
-      "cubers": 30695
+      "cubers": 30696
     },
     {
       "iso2": "IN",
@@ -98,7 +98,7 @@
       "iso2": "PE",
       "name": "Peru",
       "continentId": "_South America",
-      "cubers": 4615
+      "cubers": 4616
     },
     {
       "iso2": "TW",
@@ -152,7 +152,7 @@
       "iso2": "SE",
       "name": "Sweden",
       "continentId": "_Europe",
-      "cubers": 3145
+      "cubers": 3151
     },
     {
       "iso2": "UA",
@@ -260,7 +260,7 @@
       "iso2": "KZ",
       "name": "Kazakhstan",
       "continentId": "_Asia",
-      "cubers": 1408
+      "cubers": 1410
     },
     {
       "iso2": "HU",
@@ -320,7 +320,7 @@
       "iso2": "BD",
       "name": "Bangladesh",
       "continentId": "_Asia",
-      "cubers": 846
+      "cubers": 858
     },
     {
       "iso2": "CZ",
@@ -488,7 +488,7 @@
       "iso2": "PA",
       "name": "Panama",
       "continentId": "_North America",
-      "cubers": 297
+      "cubers": 304
     },
     {
       "iso2": "TN",
